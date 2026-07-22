@@ -1,0 +1,23 @@
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Build outputs and downloaded dependencies
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and secrets
+scripts/local-config.ps1
+.env
+.env.*
+!.env.example
+
+# Logs and release artifacts
+logs/
+*.log
+release/
+*.zip
